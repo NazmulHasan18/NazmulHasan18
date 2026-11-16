@@ -96,21 +96,21 @@ When I'm not coding, I'm probably reading about systems design or optimizing som
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1159 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.77 % 
-🌆 Daytime                3641 commits        █████████████░░░░░░░░░░░░   52.68 % 
-🌃 Evening                2051 commits        ███████░░░░░░░░░░░░░░░░░░   29.67 % 
-🌙 Night                  61 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
+🌞 Morning                1173 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.73 % 
+🌆 Daytime                3706 commits        █████████████░░░░░░░░░░░░   52.84 % 
+🌃 Evening                2073 commits        ███████░░░░░░░░░░░░░░░░░░   29.56 % 
+🌙 Night                  61 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.87 % 
 ```
 📅 **I'm Most Productive on Tuesday** 
 
 ```text
-Monday                   1309 commits        █████░░░░░░░░░░░░░░░░░░░░   18.94 % 
-Tuesday                  1313 commits        █████░░░░░░░░░░░░░░░░░░░░   19.00 % 
-Wednesday                1226 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.74 % 
-Thursday                 1284 commits        █████░░░░░░░░░░░░░░░░░░░░   18.58 % 
-Friday                   752 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.88 % 
-Saturday                 668 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.66 % 
-Sunday                   360 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
+Monday                   1315 commits        █████░░░░░░░░░░░░░░░░░░░░   18.75 % 
+Tuesday                  1337 commits        █████░░░░░░░░░░░░░░░░░░░░   19.06 % 
+Wednesday                1244 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.74 % 
+Thursday                 1308 commits        █████░░░░░░░░░░░░░░░░░░░░   18.65 % 
+Friday                   752 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.72 % 
+Saturday                 683 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.74 % 
+Sunday                   374 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
 ```
 
 
@@ -118,38 +118,37 @@ Sunday                   360 commits         █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-TypeScript               8 hrs 25 mins       ██████████░░░░░░░░░░░░░░░   40.41 % 
-JavaScript               6 hrs 16 mins       ████████░░░░░░░░░░░░░░░░░   30.06 % 
-Markdown                 2 hrs 58 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.26 % 
-Other                    2 hrs 7 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.21 % 
-Bash                     1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   04.95 % 
+JavaScript               15 hrs 25 mins      ████████████░░░░░░░░░░░░░   49.47 % 
+TypeScript               6 hrs 43 mins       █████░░░░░░░░░░░░░░░░░░░░   21.60 % 
+Other                    3 hrs 22 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.84 % 
+Bash                     2 hrs 36 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.39 % 
+Markdown                 2 hrs 35 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.32 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 18 hrs 51 mins (90.43%)
+⏱ AI Coding Time: 29 hrs 11 mins (93.64%)
 
-✍️ 6,183 lines written by AI, 33 lines written by hand (99.47% AI-written)
+✍️ 8,652 lines written by AI, 46 lines written by hand (99.47% AI-written)
 
-🔤 5,224,532 Input Tokens, 1,423,441 Output Tokens
+🔤 8,519,070 Input Tokens, 2,268,993 Output Tokens
 
-💵 $110.15 Estimated AI Cost This Week
+💵 $179.71 Estimated AI Cost This Week
 
-🧠 49 AI Sessions, 295 AI Prompts
+🧠 69 AI Sessions, 479 AI Prompts
 
-Opus                     6,787 lines         █████████████████████████   100.00 % 
-Claude-Code              0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+Opus                     9,529 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 99.47% of written lines came from AI
-📄 Detailed Prompter — average 740 characters per prompt
-🔁 Iterative Prompter — average 6 prompts per session
-🚀 High AI Trust — 1.01% of changed lines were hand-edited
+📄 Detailed Prompter — average 822 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 3.02% of changed lines were hand-edited
 ```
 
 
- Last Updated on 09/11/2026 05:14:33 UTC
+ Last Updated on 16/11/2026 05:27:01 UTC
 <!--END_SECTION:waka-->
 
 ---
